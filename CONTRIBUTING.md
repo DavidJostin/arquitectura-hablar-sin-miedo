@@ -3,13 +3,13 @@
 ## Ramas
 - `main`: versión estable. **Nadie sube directo a `main`.**
 - `develop`: integración del trabajo del equipo.
-- Ramas de trabajo: `HSM-XX-descripcion` (XX = número de la tarea en Jira), creadas desde `develop`.
-  - Ejemplo: `HSM-5-detectar-muletillas`
+- Ramas de trabajo: `AD-XX-descripcion` (XX = número de la tarea en Jira), creadas desde `develop`.
+  - Ejemplo: `AD-5-detectar-muletillas`
 
 ## Commits
 Cada commit empieza con la clave de Jira:
 ```
-HSM-5 detectar muletillas
+AD-5 detectar muletillas
 ```
 
 ## Pull requests
@@ -21,9 +21,9 @@ HSM-5 detectar muletillas
 ## Flujo rápido
 ```bash
 git checkout develop && git pull
-git checkout -b HSM-5-detectar-muletillas
+git checkout -b AD-5-detectar-muletillas
 # ...cambios...
-git commit -m "HSM-5 detectar muletillas"
-git push -u origin HSM-5-detectar-muletillas
+git commit -m "AD-5 detectar muletillas"
+git push -u origin AD-5-detectar-muletillas
 # abrir PR hacia develop
 ```

@@ -1,5 +1,4 @@
-## Clave de Jira
-HSM-
+**Clave de Jira:** AD-
 
 ## ¿Qué se hizo?
 -
@@ -8,6 +7,6 @@ HSM-
 -
 
 ## Checklist
-- [ ] La rama sigue el formato `HSM-XX-descripcion`
+- [ ] La rama sigue el formato `AD-XX-descripcion`
 - [ ] Los commits empiezan con la clave de Jira
 - [ ] El PR apunta a `develop`

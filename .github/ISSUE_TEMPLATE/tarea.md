@@ -1,11 +1,11 @@
 ---
 name: Tarea
 about: Trabajo planificado del proyecto
-title: "HSM-XX "
+title: "AD-XX "
 labels: tarea
 ---
 
-**Clave de Jira:** HSM-
+**Clave de Jira:** AD-
 
 ## Descripción
 ¿Qué hay que hacer?
